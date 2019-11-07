@@ -38,8 +38,9 @@ Inside the directory, you can run some built-in commands:
 ## print different cases of using groupArrayElements Function on the terminal
 
 ``` node khaled-twig-challenge.js ```
-<p>
-<img scr="https://1.bp.blogspot.com/-QP_4ZTRm6BY/XcSDbKuquQI/AAAAAAAAAZ8/-TsLvLzhOzkxxb_DO4H7Qo-gdh3EOhnZgCLcBGAsYHQ/s1600/Screenshot%2B2019-11-07%2Bat%2B20.49.26.png" alt='Build errors'>
+
+<p align='center'>
+<img src="https://1.bp.blogspot.com/-QP_4ZTRm6BY/XcSDbKuquQI/AAAAAAAAAZ8/-TsLvLzhOzkxxb_DO4H7Qo-gdh3EOhnZgCLcBGAsYHQ/s1600/Screenshot%2B2019-11-07%2Bat%2B20.49.26.png" alt='Build errors'>
 </p>
 
 
