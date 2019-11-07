@@ -20,7 +20,7 @@ if you get this error that's mean you didn't install node correctly:
 
 ## Test the code
 
-Download/Clone Twig-Challenge Directory.
+```Download/Clone``` : ```Twig-Challenge``` Directory.
 
 Once the installation is done, you can open your project folder:
 ``` cd Twig-Challenge  ```
@@ -46,7 +46,7 @@ Inside the directory, you can run some built-in commands:
 
 
 
-## Note
+## Note:
 I believe my unit test covered all the requirement but I was not sure about your expectation for the following case so I didn't cover it.
 
 if the array = ```[1,2,3,4,5,6,7,8,9,10]```
