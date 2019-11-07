@@ -1,8 +1,6 @@
-# T-code
+# Twig Challenge
 
 ## Quick Overview
-
-### Get Started Immediately
 
 ## Requirement
 
@@ -20,7 +18,7 @@ if you get this error that's mean you didn't install node correctly:
 
 ```command not found: node```
 
-## Test the code through
+## Test the code
 
 Download/Clone Twig-Challenge Directory.
 
@@ -29,19 +27,19 @@ Once the installation is done, you can open your project folder:
 
 Inside the directory, you can run some built-in commands:
 
-## Run the unit test
+## Run the test
 
 ```npm test``` or ```yarn test```
 
 <p align='center'>
-<img src='https://1.bp.blogspot.com/-xTwCMQzUHP0/XcSCflhDPpI/AAAAAAAAAZ4/37GvjqDcuA8ZP9UWfIBHB4J_LAr5Y6FegCEwYBhgL/s320/Screenshot%2B2019-11-07%2Bat%2B20.41.59.png' width='600' alt='Build errors'>
+<img src='https://1.bp.blogspot.com/-xTwCMQzUHP0/XcSCflhDPpI/AAAAAAAAAZ4/37GvjqDcuA8ZP9UWfIBHB4J_LAr5Y6FegCEwYBhgL/s1600/Screenshot%2B2019-11-07%2Bat%2B20.41.59.png' alt='Build errors'>
 </p>
 
 ## print different cases of using groupArrayElements Function on the terminal
 
 ``` node khaled-twig-challenge.js ```
-
-<img scr="https://1.bp.blogspot.com/-QP_4ZTRm6BY/XcSDbKuquQI/AAAAAAAAAZ8/-TsLvLzhOzkxxb_DO4H7Qo-gdh3EOhnZgCLcBGAsYHQ/s320/Screenshot%2B2019-11-07%2Bat%2B20.49.26.png" width='600' alt='Build errors'>
+<p>
+<img scr="https://1.bp.blogspot.com/-QP_4ZTRm6BY/XcSDbKuquQI/AAAAAAAAAZ8/-TsLvLzhOzkxxb_DO4H7Qo-gdh3EOhnZgCLcBGAsYHQ/s1600/Screenshot%2B2019-11-07%2Bat%2B20.49.26.png" alt='Build errors'>
 </p>
 
 
