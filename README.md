@@ -50,8 +50,10 @@ Inside the directory, you can run some built-in commands:
 I believe my unit test covered all the requirement but I was not sure about your expectation for the following case so I didn't cover it.
 
 if the array = ```[1,2,3,4,5,6,7,8,9,10]```
-and we need to divide it into 3
-what do you expect the result to equall!
-```[[1,2,3,4], [5,6,7], [8,9,10]]```
-```[[1,2,3], [4,5,6], [7,8,9,10]]```
+<br>
+and we need to divide it into 3 arrays
+<br>
+what do you expect the result to equall! <br>
+```[[1,2,3,4], [5,6,7], [8,9,10]]``` <br>
+```[[1,2,3], [4,5,6], [7,8,9,10]]``` <br>
 ```[[1,2,3,4], [5,6,7,8], [9,10]]```
